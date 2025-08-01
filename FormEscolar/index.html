@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulario Escolar - E.E.S.T N°6</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 id="title">Encuesta Escolar 2025</h1>
+    <p id="description">Por favor, completa esta encuesta para ayudarnos a mejorar tu experiencia educativa.</p>
+
+    <form id="survey-form">
+      <label id="name-label" for="name">Nombre y apellido completo:</label>
+      <input type="text" id="name" name="name" placeholder="Ej: Ruth Micaela Hidalgo" required />
+
+      <label id="email-label" for="email">Correo electrónico institucional:</label>
+      <input type="email" id="email" name="email" placeholder="Ej: ruthmicaelahidalgo@gmail.com" required />
+
+      <label id="number-label" for="number">Edad:</label>
+      <input type="number" id="number" name="age" min="10" max="100" placeholder="Ej: 18" />
+
+      <label for="dropdown">Nivel educativo actual:</label>
+      <select id="dropdown" name="level">
+        <option value="" disabled selected>Selecciona una opción</option>
+        <option value="basico">Básico (1er-3er año)</option>
+        <option value="superios">Superior (4to-7mo año)</option>
+      </select>
+
+      <fieldset>
+        <legend>¿Cómo calificas la calidad educativa?</legend>
+        <label><input type="radio" name="calidad" value="excelente" /> Excelente</label>
+        <label><input type="radio" name="calidad" value="buena" /> Buena</label>
+        <label><input type="radio" name="calidad" value="regular" /> Regular</label>
+        <label><input type="radio" name="calidad" value="mala" /> Podría mejorar</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>¿Qué recursos utilizás habitualmente? (selecciona todos los que correspondan)</legend>
+        <label><input type="checkbox" value="libros" /> Libros físicos</label>
+        <label><input type="checkbox" value="videos" /> Videos educativos</label>
+        <label><input type="checkbox" value="plataformas" /> Plataformas online</label>
+      </fieldset>
+
+      <label for="comments">Comentarios adicionales:</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Escribe tus sugerencias o comentarios aquí..."></textarea>
+
+      <input type="submit" id="submit" value="Enviar encuesta" />
+    </form>
+  </body>
+</html>
