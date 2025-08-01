@@ -146,6 +146,8 @@ iframe {
   background-color: #ff1a1a;
 }
 
+/* Nueva sección Galería */
+
 #gallery {
   text-align: center;
 }
@@ -178,6 +180,7 @@ footer {
   border-top: 2px solid #cc0000;
 }
 
+/* Hacer header fijo en top */
 header {
   position: fixed;
   top: 0;
@@ -186,6 +189,7 @@ header {
   z-index: 1000;
 }
 
+/* Para que el main no quede tapado por el header fijo */
 main {
   padding-top: 100px; 
 }
